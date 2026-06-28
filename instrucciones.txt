@@ -1,0 +1,9 @@
+1. sistemas extrictamente en lazy loading
+2. estandar de defensa contra errores, bucles y condicionales try, except para evitar colapsos
+3. estandar industrial extricto, nivel elite MIT
+4. sistema modular independiendes, prohibicion extricta de no cumplir la independencia de modulos
+5. sistema extricto de independencia bajo la metodologia virtual independiente, entorno virtual.
+6. uso extricto de .format(), queda prohibido el uso de f-strings
+7. uso extricto de limpieza de consola al inicializar el modulo
+8. queda prohibido ditar o crear codigo sin la autorizacion directa, pide siempre autorizacion
+9. si se debe cambiar algo que ya esta establecido, manten el nombre y todas las dependencias, no cambien el nombre original

@@ -1,0 +1,16 @@
+========================================================================
+COMANDOS ÚTILES PARA EL ENTORNO VIRTUAL Y EJECUCIÓN (POWERSHELL)
+========================================================================
+
+1. Activar el entorno virtual:
+.venv\Scripts\Activate.ps1
+
+2. Si te da error de políticas al activar (ejecutar antes):
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+
+3. Desactivar el entorno virtual cuando termines:
+deactivate
+
+4. Ejecutar el módulo de creación de tablas:
+python src/crear_tabla.py
+========================================================================
